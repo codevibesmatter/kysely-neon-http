@@ -1,0 +1,14 @@
+
+
+> @repo/kysely-neon-http@1.0.0 build /home/ben-freed/dev/vibestack/packages/kysely-neon-http
+> unbuild
+
+[36mℹ[39m [36mBuilding kysely-neon-http[39m                                        [90m9:52:22 AM[39m
+[36mℹ[39m Cleaning dist directory: [36m./dist[39m                                  [90m9:52:22 AM[39m
+[32m✔[39m [32mBuild succeeded for kysely-neon-http[39m                             [90m9:52:30 AM[39m
+[90m[[90m9:52:30 AM[90m][39m   [1mdist/index.cjs[22m (total size: [36m6.61 kB[39m, chunk size: [36m6.61 kB[39m, exports: [90mNeonHTTPConnection, NeonHTTPDialect, NeonHTTPDriver[39m)
+
+[90m[[90m9:52:30 AM[90m][39m   [1mdist/index.mjs[22m (total size: [36m6.48 kB[39m, chunk size: [36m6.48 kB[39m, exports: [90mNeonHTTPConnection, NeonHTTPDialect, NeonHTTPDriver[39m)
+
+Σ Total dist size (byte size): [36m21.4 kB[39m
+                                                                    [90m9:52:30 AM[39m

@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/neon-http-dialect.ts","./src/types.ts","./src/connections/index.ts","./src/connections/neon-http-connection.ts","./src/drivers/index.ts","./src/drivers/neon-http-driver.ts"],"errors":true,"version":"5.8.3"}
